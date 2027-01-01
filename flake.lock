@@ -8,11 +8,11 @@
         "rust-analyzer-src": "rust-analyzer-src"
       },
       "locked": {
-        "lastModified": 1798473549,
-        "narHash": "sha256-Yyo2hrZHmHMK6QYpovN/RPk/NnmwRr+/rH1SkHpu1ME=",
+        "lastModified": 1798555622,
+        "narHash": "sha256-DpnLP+NnS7bs5DqgLA0N1iKuPLVYQIQlnUNcbvlku4o=",
         "owner": "nix-community",
         "repo": "fenix",
-        "rev": "d5e5055f2e7109b55df0c4ef32187ecf7cd4830f",
+        "rev": "aadfe93dad999dd522f3106204a2104e6977cc1a",
         "type": "github"
       },
       "original": {
